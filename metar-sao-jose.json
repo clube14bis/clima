@@ -1,7 +1,7 @@
 {
   "aeroporto": "São José do Rio Preto — SP",
-  "validade": "2026-12-12 04:00:00",
-  "recebimento": "2026-12-12 03:55:07",
-  "metar": "METAR SBSR 120400Z 03002KT CAVOK 25/22 Q1014=",
+  "validade": "2026-12-12 20:00:00",
+  "recebimento": "2026-12-12 19:55:09",
+  "metar": "METAR SBSR 122000Z 23005KT 9999 VCSH VCTS SCT025 FEW030CB BKN070 24/22 Q1013 RETS=",
   "fonte": "REDEMET · DECEA"
 }
