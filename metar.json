@@ -1,17 +1,17 @@
 {
   "icaoId": "SBSR",
-  "receiptTime": "2026-12-18T17:10:27.221Z",
-  "obsTime": 1797613200,
-  "reportTime": "2026-12-18T17:00:00.000Z",
-  "temp": 32,
+  "receiptTime": "2026-12-18T21:10:36.602Z",
+  "obsTime": 1797627600,
+  "reportTime": "2026-12-18T21:00:00.000Z",
+  "temp": 30,
   "dewp": 22,
-  "wdir": 270,
-  "wspd": 6,
+  "wdir": 90,
+  "wspd": 7,
   "visib": "6+",
-  "altim": 1012,
+  "altim": 1010,
   "qcField": 0,
   "metarType": "METAR",
-  "rawOb": "METAR SBSR 181700Z 27006KT 9999 SCT030 32/22 Q1012",
+  "rawOb": "METAR SBSR 182100Z 09007KT 9999 FEW030 FEW035TCU SCT070 30/22 Q1010 RETS",
   "lat": -20.817,
   "lon": -49.407,
   "elev": 537,
@@ -19,8 +19,16 @@
   "cover": "SCT",
   "clouds": [
     {
-      "cover": "SCT",
+      "cover": "FEW",
       "base": 3000
+    },
+    {
+      "cover": "FEW",
+      "base": 3500
+    },
+    {
+      "cover": "SCT",
+      "base": 7000
     }
   ],
   "fltCat": "VFR",
