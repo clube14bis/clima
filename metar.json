@@ -1,17 +1,18 @@
 {
   "icaoId": "SBSR",
-  "receiptTime": "2026-12-19T20:10:24.044Z",
-  "obsTime": 1797710400,
-  "reportTime": "2026-12-19T20:00:00.000Z",
-  "temp": 31,
-  "dewp": 21,
-  "wdir": "VRB",
-  "wspd": 3,
-  "visib": "6+",
-  "altim": 1011,
+  "receiptTime": "2026-12-19T23:10:25.989Z",
+  "obsTime": 1797721200,
+  "reportTime": "2026-12-19T23:00:00.000Z",
+  "temp": 20,
+  "dewp": 19,
+  "wdir": 270,
+  "wspd": 10,
+  "visib": 3.11,
+  "altim": 1016,
   "qcField": 0,
+  "wxString": "-RA BR",
   "metarType": "METAR",
-  "rawOb": "METAR SBSR 192000Z VRB03KT 9999 FEW035 FEW045TCU BKN100 31/21 Q1011",
+  "rawOb": "METAR SBSR 192300Z 27010KT 5000 -RA BR SCT015 BKN070 20/19 Q1016",
   "lat": -20.817,
   "lon": -49.407,
   "elev": 537,
@@ -19,19 +20,15 @@
   "cover": "BKN",
   "clouds": [
     {
-      "cover": "FEW",
-      "base": 3500
-    },
-    {
-      "cover": "FEW",
-      "base": 4500
+      "cover": "SCT",
+      "base": 1500
     },
     {
       "cover": "BKN",
-      "base": 10000
+      "base": 7000
     }
   ],
-  "fltCat": "VFR",
+  "fltCat": "MVFR",
   "distanceKm": 11.2,
   "source": "AviationWeather.gov"
 }
