@@ -1,32 +1,23 @@
 {
   "icaoId": "SBSR",
-  "receiptTime": "2026-12-26T22:10:23.012Z",
-  "obsTime": 1798322400,
-  "reportTime": "2026-12-26T22:00:00.000Z",
-  "temp": 32,
-  "dewp": 17,
-  "wdir": 240,
-  "wspd": 5,
+  "receiptTime": "2026-12-27T01:10:38.773Z",
+  "obsTime": 1798333200,
+  "reportTime": "2026-12-27T01:00:00.000Z",
+  "temp": 29,
+  "dewp": 19,
+  "wdir": 170,
+  "wspd": 3,
   "visib": "6+",
-  "altim": 1011,
+  "altim": 1014,
   "qcField": 0,
   "metarType": "METAR",
-  "rawOb": "METAR SBSR 262200Z 24005KT 9999 FEW040 FEW050TCU 32/17 Q1011",
+  "rawOb": "METAR SBSR 270100Z 17003KT CAVOK 29/19 Q1014",
   "lat": -20.817,
   "lon": -49.407,
   "elev": 537,
   "name": "Sao Jose do Rio Preto Arpt, SP, BR",
-  "cover": "FEW",
-  "clouds": [
-    {
-      "cover": "FEW",
-      "base": 4000
-    },
-    {
-      "cover": "FEW",
-      "base": 5000
-    }
-  ],
+  "cover": "CAVOK",
+  "clouds": [],
   "fltCat": "VFR",
   "distanceKm": 11.2,
   "source": "AviationWeather.gov"
