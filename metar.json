@@ -1,29 +1,33 @@
 {
   "icaoId": "SBSR",
-  "receiptTime": "2027-01-02T03:10:55.931Z",
-  "obsTime": 1798858800,
-  "reportTime": "2027-01-02T03:00:00.000Z",
-  "temp": 27,
-  "dewp": 21,
-  "wdir": 180,
-  "wspd": 8,
+  "receiptTime": "2027-01-02T10:10:28.063Z",
+  "obsTime": 1798884000,
+  "reportTime": "2027-01-02T10:00:00.000Z",
+  "temp": 22,
+  "dewp": 19,
+  "wdir": 210,
+  "wspd": 3,
   "visib": "6+",
-  "altim": 1016,
+  "altim": 1017,
   "qcField": 0,
   "metarType": "METAR",
-  "rawOb": "METAR SBSR 020300Z 18008KT 9999 SCT025 SCT070 27/21 Q1016",
+  "rawOb": "METAR SBSR 021000Z 21003KT 9999 FEW010 SCT025 BKN070 22/19 Q1017",
   "lat": -20.817,
   "lon": -49.407,
   "elev": 537,
   "name": "Sao Jose do Rio Preto Arpt, SP, BR",
-  "cover": "SCT",
+  "cover": "BKN",
   "clouds": [
+    {
+      "cover": "FEW",
+      "base": 1000
+    },
     {
       "cover": "SCT",
       "base": 2500
     },
     {
-      "cover": "SCT",
+      "cover": "BKN",
       "base": 7000
     }
   ],
